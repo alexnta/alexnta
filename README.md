@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/alexnta-banner.svg" alt="Nguyen Truong An — workspace at sunset" width="100%" />
+  <img src="./assets/alexnta-banner.svg?v=sunset-20261207" alt="Nguyen Truong An — workspace at sunset" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/alexnta-typing.svg" alt="My personal motto" width="100%" />
+  <img src="./assets/alexnta-typing.svg?v=sunset-20261207" alt="My personal motto" width="100%" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://github.com/alexnta"><img src="./assets/badges/github-profile.svg" alt="GitHub: alexnta" /></a>
-  <a href="https://github.com/alexnta?tab=repositories"><img src="./assets/badges/repositories.svg" alt="Explore my repositories" /></a>
+  <a href="https://github.com/alexnta?tab=repositories"><img src="./assets/badges/repositories.svg?v=sunset-20261207" alt="Explore my repositories" /></a>
 </p>
 
 ---
