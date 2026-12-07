@@ -12,6 +12,10 @@
 </p>
 
 <p align="center">
+  <img src="./assets/nami-orange-juice.gif" alt="Nami sipping orange juice" width="220" />
+</p>
+
+<p align="center">
   <a href="https://github.com/alexnta"><img src="./assets/badges/github-profile.svg" alt="GitHub: alexnta" /></a>
   <a href="https://github.com/alexnta?tab=repositories"><img src="https://raw.githubusercontent.com/alexnta/alexnta/841807408ca74f6a4cc704408832280f3cd0211e/assets/badges/repositories.svg" alt="Explore my repositories" /></a>
 </p>
